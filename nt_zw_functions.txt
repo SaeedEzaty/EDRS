@@ -1,53 +1,53 @@
-# Nt و Zw Functions در ویندوز
+# Nt and Zw Functions in Windows
 
-NtCreateFile : ایجاد فایل یا دستگاه جدید
-NtOpenFile : باز کردن فایل یا دستگاه موجود
-NtDeleteFile : حذف یک فایل
-NtSetInformationFile : تغییر اطلاعات یا ویژگی‌های فایل
-NtQueryDirectoryFile : فهرست کردن فایل‌ها در یک دایرکتوری
-NtReadFile : خواندن داده‌ها از یک فایل
-NtWriteFile : نوشتن داده‌ها در یک فایل
-NtDeviceIoControlFile : ارسال دستورات به دستگاه‌ها
+NtCreateFile : Create a new file or device
+NtOpenFile : Open an existing file or device
+NtDeleteFile : Delete a file
+NtSetInformationFile : Modify file information or attributes
+NtQueryDirectoryFile : List files in a directory
+NtReadFile : Read data from a file
+NtWriteFile : Write data to a file
+NtDeviceIoControlFile : Send control codes to devices
 
-NtCreateKey : ایجاد کلید رجیستری جدید
-NtOpenKey : باز کردن کلید رجیستری موجود
-NtOpenKeyEx : باز کردن کلید رجیستری با گزینه‌های اضافی
-NtDeleteKey : حذف یک کلید رجیستری
-NtDeleteValueKey : حذف مقدار یک کلید رجیستری
-NtSetValueKey : ایجاد یا تغییر مقدار کلید رجیستری
-NtRenameKey : تغییر نام کلید رجیستری
-NtQueryValueKey : دریافت مقدار یک کلید رجیستری
-NtEnumerateKey : فهرست کردن کلیدهای زیرمجموعه یک کلید رجیستری
-NtEnumerateValueKey : فهرست کردن مقادیر داخل یک کلید رجیستری
+NtCreateKey : Create a new registry key
+NtOpenKey : Open an existing registry key
+NtOpenKeyEx : Open a registry key with extended options
+NtDeleteKey : Delete a registry key
+NtDeleteValueKey : Delete a value from a registry key
+NtSetValueKey : Create or modify a registry key value
+NtRenameKey : Rename a registry key
+NtQueryValueKey : Retrieve the value of a registry key
+NtEnumerateKey : List subkeys of a registry key
+NtEnumerateValueKey : List values inside a registry key
 
-NtCreateUserProcess : ایجاد فرآیند کاربر جدید
-NtTerminateProcess : خاتمه دادن یک فرآیند
-NtTerminateThread : خاتمه دادن یک رشته (Thread)
-NtResumeThread : ادامه دادن اجرای یک رشته متوقف شده
-NtSuspendThread : متوقف کردن اجرای یک رشته
-NtQuerySystemInformation : دریافت اطلاعات سیستم و منابع
+NtCreateUserProcess : Create a new user process
+NtTerminateProcess : Terminate a process
+NtTerminateThread : Terminate a thread
+NtResumeThread : Resume a suspended thread
+NtSuspendThread : Suspend a running thread
+NtQuerySystemInformation : Retrieve system information and resources
 
-NtMapViewOfSection : نگاشت بخش حافظه به فضای کاربر
-NtUnmapViewOfSection : لغو نگاشت یک بخش حافظه
-NtCreateSection : ایجاد بخش حافظه مشترک بین فرآیندها
-NtOpenSection : باز کردن یک بخش حافظه موجود
-NtProtectVirtualMemory : تغییر محافظت حافظه در فرآیند
-NtWriteVirtualMemory : نوشتن داده در حافظه یک فرآیند
-NtReadVirtualMemory : خواندن داده از حافظه یک فرآیند
+NtMapViewOfSection : Map a memory section into user space
+NtUnmapViewOfSection : Unmap a memory section
+NtCreateSection : Create a shared memory section
+NtOpenSection : Open an existing memory section
+NtProtectVirtualMemory : Change memory protection in a process
+NtWriteVirtualMemory : Write data into a process memory
+NtReadVirtualMemory : Read data from a process memory
 
-ZwCreateFile : مشابه NtCreateFile، ایجاد فایل
-ZwOpenFile : مشابه NtOpenFile، باز کردن فایل
-ZwDeleteFile : مشابه NtDeleteFile، حذف فایل
-ZwSetInformationFile : مشابه NtSetInformationFile، تغییر اطلاعات فایل
+ZwCreateFile : Same as NtCreateFile, create a file
+ZwOpenFile : Same as NtOpenFile, open a file
+ZwDeleteFile : Same as NtDeleteFile, delete a file
+ZwSetInformationFile : Same as NtSetInformationFile, modify file info
 
-ZwCreateKey : ایجاد کلید رجیستری
-ZwOpenKey : باز کردن کلید رجیستری
-ZwOpenKeyEx : باز کردن کلید رجیستری با گزینه‌های اضافی
-ZwDeleteKey : حذف کلید رجیستری
-ZwDeleteValueKey : حذف مقدار کلید رجیستری
-ZwSetValueKey : ایجاد یا تغییر مقدار کلید رجیستری
-ZwRenameKey : تغییر نام کلید رجیستری
+ZwCreateKey : Create a registry key
+ZwOpenKey : Open a registry key
+ZwOpenKeyEx : Open a registry key with extended options
+ZwDeleteKey : Delete a registry key
+ZwDeleteValueKey : Delete a value from a registry key
+ZwSetValueKey : Create or modify a registry key value
+ZwRenameKey : Rename a registry key
 
-ZwCreateUserProcess : ایجاد فرآیند کاربر
-ZwTerminateProcess : خاتمه دادن فرآیند
-ZwTerminateThread : خاتمه دادن رشته
+ZwCreateUserProcess : Create a user process
+ZwTerminateProcess : Terminate a process
+ZwTerminateThread : Terminate a thread
