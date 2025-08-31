@@ -1,0 +1,53 @@
+# Nt و Zw Functions در ویندوز
+
+NtCreateFile : ایجاد فایل یا دستگاه جدید
+NtOpenFile : باز کردن فایل یا دستگاه موجود
+NtDeleteFile : حذف یک فایل
+NtSetInformationFile : تغییر اطلاعات یا ویژگی‌های فایل
+NtQueryDirectoryFile : فهرست کردن فایل‌ها در یک دایرکتوری
+NtReadFile : خواندن داده‌ها از یک فایل
+NtWriteFile : نوشتن داده‌ها در یک فایل
+NtDeviceIoControlFile : ارسال دستورات به دستگاه‌ها
+
+NtCreateKey : ایجاد کلید رجیستری جدید
+NtOpenKey : باز کردن کلید رجیستری موجود
+NtOpenKeyEx : باز کردن کلید رجیستری با گزینه‌های اضافی
+NtDeleteKey : حذف یک کلید رجیستری
+NtDeleteValueKey : حذف مقدار یک کلید رجیستری
+NtSetValueKey : ایجاد یا تغییر مقدار کلید رجیستری
+NtRenameKey : تغییر نام کلید رجیستری
+NtQueryValueKey : دریافت مقدار یک کلید رجیستری
+NtEnumerateKey : فهرست کردن کلیدهای زیرمجموعه یک کلید رجیستری
+NtEnumerateValueKey : فهرست کردن مقادیر داخل یک کلید رجیستری
+
+NtCreateUserProcess : ایجاد فرآیند کاربر جدید
+NtTerminateProcess : خاتمه دادن یک فرآیند
+NtTerminateThread : خاتمه دادن یک رشته (Thread)
+NtResumeThread : ادامه دادن اجرای یک رشته متوقف شده
+NtSuspendThread : متوقف کردن اجرای یک رشته
+NtQuerySystemInformation : دریافت اطلاعات سیستم و منابع
+
+NtMapViewOfSection : نگاشت بخش حافظه به فضای کاربر
+NtUnmapViewOfSection : لغو نگاشت یک بخش حافظه
+NtCreateSection : ایجاد بخش حافظه مشترک بین فرآیندها
+NtOpenSection : باز کردن یک بخش حافظه موجود
+NtProtectVirtualMemory : تغییر محافظت حافظه در فرآیند
+NtWriteVirtualMemory : نوشتن داده در حافظه یک فرآیند
+NtReadVirtualMemory : خواندن داده از حافظه یک فرآیند
+
+ZwCreateFile : مشابه NtCreateFile، ایجاد فایل
+ZwOpenFile : مشابه NtOpenFile، باز کردن فایل
+ZwDeleteFile : مشابه NtDeleteFile، حذف فایل
+ZwSetInformationFile : مشابه NtSetInformationFile، تغییر اطلاعات فایل
+
+ZwCreateKey : ایجاد کلید رجیستری
+ZwOpenKey : باز کردن کلید رجیستری
+ZwOpenKeyEx : باز کردن کلید رجیستری با گزینه‌های اضافی
+ZwDeleteKey : حذف کلید رجیستری
+ZwDeleteValueKey : حذف مقدار کلید رجیستری
+ZwSetValueKey : ایجاد یا تغییر مقدار کلید رجیستری
+ZwRenameKey : تغییر نام کلید رجیستری
+
+ZwCreateUserProcess : ایجاد فرآیند کاربر
+ZwTerminateProcess : خاتمه دادن فرآیند
+ZwTerminateThread : خاتمه دادن رشته
